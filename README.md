@@ -6,6 +6,7 @@
 
 ### NINTENDO SWITCH · UNOFFICIAL PORT
 
+
 [![Animated project introduction](https://readme-typing-svg.demolab.com/?font=Cinzel&weight=700&size=24&duration=3200&pause=1000&color=66B861&center=true&vCenter=true&width=700&height=65&lines=Grand+Theft+Auto+V+on+Nintendo+Switch%3BAn+unofficial+homebrew+project%3BFirst+public+release+pending)](https://github.com/DenverCoder1/readme-typing-svg)
 
 **Project maintained by JJ(João)**
