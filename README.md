@@ -11,8 +11,8 @@
 
 **Project maintained by JJ(João)**
 
-[![GitHub Releases](https://img.shields.io/badge/GITHUB-RELEASES-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JoaoDavi-201000/GTA-V-Port/releases)
-[![Release status](https://img.shields.io/badge/RELEASE-STATUS-343A46?style=for-the-badge)](#release-status)
+[![Build guide](https://img.shields.io/badge/BUILD-GUIDE-238636?style=for-the-badge&logo=github&logoColor=white)](BUILD_SWITCH.md)
+[![Hardware testing](https://img.shields.io/badge/HARDWARE-TESTING-343A46?style=for-the-badge)](#source-and-hardware-testing)
 
 ![Platform Nintendo Switch](https://img.shields.io/badge/platform-Nintendo_Switch-E60012?style=flat-square)
 ![Project type Homebrew](https://img.shields.io/badge/project-homebrew-4C566A?style=flat-square)
@@ -20,7 +20,7 @@
 
 *An unofficial Nintendo Switch port project focused on performance and handheld play.*
 
-[Overview](#about) · [Project focus](#project-focus) · [Release status](#release-status) · [Credits](#credits)
+[Overview](#about) · [Project focus](#project-focus) · [Source and hardware testing](#source-and-hardware-testing) · [Credits](#credits)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ## About
 
-**GTA V Port** is an unofficial project to bring *Grand Theft Auto V* to the Nintendo Switch homebrew environment. This repository is the project page for release announcements and documentation.
+**GTA V Port** is an unofficial project to bring *Grand Theft Auto V* to the Nintendo Switch homebrew environment. This repository hosts the port source code and documentation.
 
 ## Project focus
 
@@ -44,9 +44,9 @@ The internal EXT1 build was tested on a **physical Nintendo Switch**. Developmen
 > [!IMPORTANT]
 > **Source only; not a ready-to-play download.** A clean build from this public source, including equivalent shaders, has not been verified on hardware. The original game, updates, DLC, compiled NRO, and game-derived shader pack are not included. Use files from your own lawfully obtained copy as described in the build guide.
 
-## Release status
+## Availability
 
-The code is available in this repository. There is no public prebuilt release.
+This repository provides source code, configuration profiles, and build documentation. It does not host a prebuilt download.
 
 
 ---
