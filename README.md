@@ -7,7 +7,7 @@
 ### NINTENDO SWITCH · UNOFFICIAL PORT
 
 
-[![Animated project introduction](https://readme-typing-svg.demolab.com/?font=Cinzel&weight=700&size=24&duration=3200&pause=1000&color=66B861&center=true&vCenter=true&width=700&height=65&lines=Grand+Theft+Auto+V+on+Nintendo+Switch%3BAn+unofficial+homebrew+project%3BFirst+public+release+pending)](https://github.com/DenverCoder1/readme-typing-svg)
+[![Animated project introduction](https://readme-typing-svg.demolab.com/?font=Cinzel&weight=700&size=24&duration=3200&pause=1000&color=66B861&center=true&vCenter=true&width=700&height=65&lines=Grand+Theft+Auto+V+on+Nintendo+Switch%3BAn+unofficial+homebrew+project%3BSource+code+available)](https://github.com/DenverCoder1/readme-typing-svg)
 
 **Project maintained by JJ(João)**
 
@@ -16,7 +16,7 @@
 
 ![Platform Nintendo Switch](https://img.shields.io/badge/platform-Nintendo_Switch-E60012?style=flat-square)
 ![Project type Homebrew](https://img.shields.io/badge/project-homebrew-4C566A?style=flat-square)
-![Public release Pending](https://img.shields.io/badge/public_release-pending-B88719?style=flat-square)
+![Hardware tested Internal EXT1](https://img.shields.io/badge/hardware_test-internal_EXT1-238636?style=flat-square)
 
 *An unofficial Nintendo Switch port project focused on performance and handheld play.*
 
@@ -35,12 +35,19 @@
 - Test gameplay and performance on Nintendo Switch hardware, with an emphasis on handheld mode.
 - Improve frame pacing and stability, and document known limitations for the public build.
 
-## Release status
+## Source and hardware testing
+
+The source for **1.0.0 (internal revision EXT1)** is provided here for developers. See the [build guide](BUILD_SWITCH.md), [profile manual](MANUAL_TOML_GTA-V-Port_1.0.0.md), [source package notes](SOURCE_PACKAGE_README.md), and [third-party notices](THIRD_PARTY_NOTICES.md).
+
+The internal EXT1 build was tested on a **physical Nintendo Switch**. Development testing covered startup, profile and language selection, open-world gameplay, manual and automatic saves, and the FPS display. Known issues include underwater rendering and inconsistent direct sunlight and shadows. Not every mission or profile was validated under the same conditions.
 
 > [!IMPORTANT]
-> **There is no public release yet.** The first public release could go live at any time. No launch date has been announced.
+> **Source only; not a ready-to-play download.** A clean build from this public source, including equivalent shaders, has not been verified on hardware. The original game, updates, DLC, compiled NRO, and game-derived shader pack are not included. Use files from your own lawfully obtained copy as described in the build guide.
 
-There is currently no build to download from this repository. Check [GitHub Releases](https://github.com/JoaoDavi-201000/GTA-V-Port/releases) for the first public build. Supported configurations, installation instructions, and known issues will be documented with the release.
+## Release status
+
+The code is available in this repository. There is no public prebuilt release.
+
 
 ---
 

@@ -1,0 +1,4 @@
+#pragma once
+#define GTA_V_PORT_VERSION "1.0.0"
+#define GTA_V_PORT_BUILD "20261207V100SRC"
+#define GTA_V_PORT_LOG_ID "GTA V-Port " GTA_V_PORT_VERSION " | build=" GTA_V_PORT_BUILD

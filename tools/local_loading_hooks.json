@@ -1,0 +1,189 @@
+{
+  "gtav_recomp.32.cpp": {
+    "before": "b381739f968e3504a912aff74f35830032c292bf7711a0de3090b076771021bc",
+    "after": "7e8b5f4c9b64d197c47b57a5f8b473c1843b975f50e75f600ec5a0ed29ca8893",
+    "insertions": [
+      [
+        2,
+        [
+          "#if defined(__SWITCH__)\n",
+          "extern \"C\" void GtavObserveStoryLoading(uint32_t);\n",
+          "#endif\n",
+          "\n"
+        ]
+      ],
+      [
+        1336,
+        [
+          "#if defined(__SWITCH__)\n",
+          "\tGtavObserveStoryLoading(r30.u32);\n",
+          "#endif\n"
+        ]
+      ],
+      [
+        1346,
+        [
+          "#if defined(__SWITCH__)\n",
+          "\tGtavObserveStoryLoading(r10.u32);\n",
+          "#endif\n"
+        ]
+      ]
+    ]
+  },
+  "gtav_recomp.126.cpp": {
+    "before": "5f49c438d09188509f69551eedbc6da06e6948cf7de07c5283ede959a93b0f83",
+    "after": "f854f9f32e657851fdc072538b567604320f7e79a1e76508ed38f03326d9aee7",
+    "insertions": [
+      [
+        2,
+        [
+          "#if defined(__SWITCH__)\n",
+          "extern \"C\" bool GtavStoryLoadingHasDeferred(uint32_t);\n",
+          "extern \"C\" bool GtavStoryLoadingDeferCompletion(uint32_t);\n",
+          "#endif\n",
+          "\n"
+        ]
+      ],
+      [
+        10196,
+        [
+          "#if defined(__SWITCH__)\n",
+          "\tif (GtavStoryLoadingHasDeferred(REX_LOAD_D_U32(0x839f0000u,25744))) { r29.s64=1; goto loc_82768734; }\n",
+          "#endif\n"
+        ]
+      ],
+      [
+        10572,
+        [
+          "#if defined(__SWITCH__)\n",
+          "\tif (GtavStoryLoadingDeferCompletion(REX_LOAD_D_U32(0x839f0000u,25744))) goto loc_82768788;\n",
+          "#endif\n"
+        ]
+      ]
+    ]
+  },
+  "gtav_recomp.174.cpp": {
+    "before": "641febc613827dd3aac3fe457136212f955bc8450344d257c5273d1e66495e38",
+    "after": "1adfe497a735b11ec3a89a70928e492edd0aa2e05ac778b503d1b869ecf86231",
+    "insertions": [
+      [
+        2,
+        [
+          "#if defined(__SWITCH__)\n",
+          "extern \"C\" bool GtavStoryLoadingWait(uint32_t);\n",
+          "#endif\n",
+          "\n"
+        ]
+      ],
+      [
+        11101,
+        [
+          "#if defined(__SWITCH__)\n",
+          "\tif (GtavStoryLoadingWait(REX_LOAD_D_U32(0x839f0000u,25744))) goto loc_827D8FA4;\n",
+          "#endif\n"
+        ]
+      ]
+    ]
+  },
+  "gtav_recomp.252.cpp": {
+    "before": "46231eaabd9b620b49aa1d9284ce05bc5a6c586a056fe968334c903d5c3ab06e",
+    "after": "d2b87052b0c87c15390cb792551c3a3913ebf4ea1c6c6b7eb65a6d8c1fad2255",
+    "insertions": [
+      [
+        2,
+        [
+          "#if defined(__SWITCH__)\n",
+          "extern \"C\" void GtavObserveStoryLoading(uint32_t);\n",
+          "#endif\n",
+          "\n"
+        ]
+      ],
+      [
+        1809,
+        [
+          "#if defined(__SWITCH__)\n",
+          "\tGtavObserveStoryLoading(r27.u32);\n",
+          "#endif\n"
+        ]
+      ]
+    ]
+  },
+  "gtav_recomp.265.cpp": {
+    "before": "90630e42fed77ec52596634d8622301783387a92ef282ff2948e0e91ce1c6065",
+    "after": "0908f7c0101ac2484a085d385c6355ab65fcd6bbd4857635fa4f9e566a21c287",
+    "insertions": [
+      [
+        2,
+        [
+          "#if defined(__SWITCH__)\n",
+          "extern \"C\" void GtavObserveStoryLoading(uint32_t);\n",
+          "#endif\n",
+          "\n"
+        ]
+      ],
+      [
+        1163,
+        [
+          "#if defined(__SWITCH__)\n",
+          "\tGtavObserveStoryLoading(r11.u32);\n",
+          "#endif\n"
+        ]
+      ],
+      [
+        1189,
+        [
+          "#if defined(__SWITCH__)\n",
+          "\tGtavObserveStoryLoading(r11.u32);\n",
+          "#endif\n"
+        ]
+      ],
+      [
+        1221,
+        [
+          "#if defined(__SWITCH__)\n",
+          "\tGtavObserveStoryLoading(r11.u32);\n",
+          "#endif\n"
+        ]
+      ],
+      [
+        1252,
+        [
+          "#if defined(__SWITCH__)\n",
+          "\tGtavObserveStoryLoading(r11.u32);\n",
+          "#endif\n"
+        ]
+      ],
+      [
+        1312,
+        [
+          "#if defined(__SWITCH__)\n",
+          "\tGtavObserveStoryLoading(r11.u32);\n",
+          "#endif\n"
+        ]
+      ]
+    ]
+  },
+  "gtav_recomp.280.cpp": {
+    "before": "6c4ae95833979148aa4f706ebb791300cc87b0aa952b5628c52341aad9090aa1",
+    "after": "3ac19fde6c0fdd17dc01440cc4c71dc2bd6e148fd06cc607438f9e66305e4907",
+    "insertions": [
+      [
+        2,
+        [
+          "#if defined(__SWITCH__)\n",
+          "extern \"C\" void GtavObserveStoryLoading(uint32_t);\n",
+          "#endif\n",
+          "\n"
+        ]
+      ],
+      [
+        1240,
+        [
+          "#if defined(__SWITCH__)\n",
+          "\tGtavObserveStoryLoading(r11.u32);\n",
+          "#endif\n"
+        ]
+      ]
+    ]
+  }
+}
